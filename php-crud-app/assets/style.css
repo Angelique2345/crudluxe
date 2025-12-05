@@ -1,0 +1,33 @@
+/* assets/style.css - minimal clean admin styles */
+:root{
+  --accent:#ff2d85;
+  --muted:#666;
+  --bg:#f7f7fa;
+  --card:#fff;
+  --shadow: 0 6px 18px rgba(0,0,0,0.06);
+  --radius:10px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; margin:0; background:var(--bg); color:#111}
+.container{max-width:1000px;margin:24px auto;padding:0 16px}
+.site-header{background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);padding:14px 16px;margin-bottom:18px;display:flex;align-items:center;justify-content:space-between}
+.site-header h1{margin:0;font-size:18px}
+.site-header a{color:inherit;text-decoration:none}
+.site-header nav a{margin-left:12px;color:var(--muted);text-decoration:none}
+.site-header nav a:hover{color:var(--accent)}
+.card{background:var(--card);padding:16px;border-radius:10px;box-shadow:var(--shadow);margin-bottom:16px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:8px;overflow:hidden;box-shadow:var(--shadow)}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #eee}
+th{background:#fafafa;font-weight:600}
+.actions a{margin-right:8px;text-decoration:none;color:var(--accent)}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+.form-row{display:flex;gap:12px}
+.form-col{flex:1}
+input[type="text"], input[type="email"], input[type="date"], input[type="time"], input[type="number"], select, textarea {
+  width:100%;padding:8px;border:1px solid #ddd;border-radius:8px;margin-top:6px;background:#fff
+}
+label{font-size:13px;color:var(--muted)}
+.form-actions{margin-top:12px}
+small{color:var(--muted)}
+.site-footer{margin-top:28px;text-align:center;color:var(--muted);padding:12px}
+@media(max-width:640px){.form-row{flex-direction:column}}
